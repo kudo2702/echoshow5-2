@@ -1,0 +1,7 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'vn.echoclock'
+    compileSdk 34
+    defaultConfig { applicationId 'vn.echoclock'; minSdk 24; targetSdk 30; versionCode 1; versionName '1.0' }
+    lint { abortOnError false; checkReleaseBuilds false }
+}
